@@ -1,0 +1,14 @@
+D:\Users\Bee\Trabalho\btg\p2\Downloader\bin\Debug\net9.0\Downloader.exe
+D:\Users\Bee\Trabalho\btg\p2\Downloader\bin\Debug\net9.0\Downloader.deps.json
+D:\Users\Bee\Trabalho\btg\p2\Downloader\bin\Debug\net9.0\Downloader.runtimeconfig.json
+D:\Users\Bee\Trabalho\btg\p2\Downloader\bin\Debug\net9.0\Downloader.dll
+D:\Users\Bee\Trabalho\btg\p2\Downloader\bin\Debug\net9.0\Downloader.pdb
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\Downloader.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\Downloader.AssemblyInfoInputs.cache
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\Downloader.AssemblyInfo.cs
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\Downloader.csproj.CoreCompileInputs.cache
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\Downloader.dll
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\refint\Downloader.dll
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\Downloader.pdb
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\Downloader.genruntimeconfig.cache
+D:\Users\Bee\Trabalho\btg\p2\Downloader\obj\Debug\net9.0\ref\Downloader.dll
